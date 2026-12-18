@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkwhilconn_github_io)?globalThis.webpackChunkwhilconn_github_io:globalThis.webpackChunkwhilconn_github_io=[]).push([[1672],{3024(h){h.exports=JSON.parse('{"authors":[{"name":"Whilconn","url":"https://github.com/Whilconn","key":"Whilconn","page":null,"count":8}]}')}}]);
