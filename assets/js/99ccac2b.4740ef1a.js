@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwhilconn_github_io=self.webpackChunkwhilconn_github_io||[]).push([[9640],{2257:t=>{t.exports=JSON.parse('{"title":"HTML","description":"HTML","slug":"/category/html","permalink":"/docs/category/html","navigation":{"previous":{"title":"\u7b80\u4ecb","permalink":"/docs/"},"next":{"title":"\u7b80\u4ecb","permalink":"/docs/html/html"}}}')}}]);
